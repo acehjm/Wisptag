@@ -1,0 +1,28 @@
+---
+import { ClientRouter } from 'astro:transitions';
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = '记录想法与文字' } = Astro.props;
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:ital,wght@0,400;0,600;1,400&family=Noto+Serif+SC:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <title>{title}</title>
+  <style is:global>
+    @import '../styles/global.css';
+  </style>
+  <ClientRouter />
+</head>
+<body>
+  <slot />
+</body>
+</html>

@@ -1,0 +1,130 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="关于 Wisptag" description="消失之前，先被看见。">
+  <main class="wrap">
+    <nav class="back">
+      <a href="/">
+        <svg width="12" height="12" viewBox="0 0 14 14" fill="none" style="vertical-align: -1px; margin-right: 6px;">
+          <path d="M12 7H2M2 7L6 3M2 7L6 11" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        全部文章
+      </a>
+    </nav>
+
+    <header class="head">
+      <h1>关于 Wisptag</h1>
+    </header>
+
+    <article class="body">
+      <p>苏格拉底常在雅典的市集上拦住行人，问一个看似简单的问题："美是什么？"没有人能立刻回答。人们说得出什么是美的——一个人、一件陶器、一场日落——却说不出美本身是什么。</p>
+      <p>念头也是如此。你说不清"一个想法"究竟是什么，但你认得出它——它在你走路时冒出来，在你半梦半醒时经过，停留片刻，然后消失。你确信它存在过，却再也无法准确复述。</p>
+      <p>这是一个值得追问的悖论：为什么最先被你确信"存在"的东西，总是最先被遗忘？</p>
+      <p>柏拉图给过一个回答，虽然他谈的是另一件事。他说，人在出生之前，灵魂已经见过真理的样子；人世间的学习，不是获得新知，而是回忆——找回本就属于你，却被遗忘的东西。</p>
+      <p>我借用这个视角，不是为了故弄玄虚，而是因为它准确描述了想法消失时发生的事：一个念头闪过，不是因为它太轻，而是因为它没有被给予"被想起"的机会。它没有消失，它只是没有留下坐标。</p>
+      <p>Wisptag 想做的，就是这一件小事：在念头显现的那一刻，不打断它，不追问它"意味着什么"，只是，记下它来过。</p>
+      <p>苏格拉底还说过一句更朴素的话：未经审视的生活，不值得过。这句话常被引用，却很少有人问下一句——要审视，首先要有东西可以审视。一闪而过、从未落地的念头，连被审视的资格都没有。这才是"记录"真正的意义。不是囤积，不是管理，而是把转瞬之念，留在一个日后可以回头凝视它的地方。</p>
+      <p class="closing">消失之前，先被看见。</p>
+      <p class="signature">这是 Wisptag 的名字，也是它唯一想做的事。</p>
+    </article>
+
+    <footer class="foot">
+      <span>© 2026 Wisptag</span>
+      <span class="foot-dot">·</span>
+      <a href="mailto:aixtestit@gmail.com">aixtestit@gmail.com</a>
+    </footer>
+  </main>
+</BaseLayout>
+
+<style is:global>
+  .about-body p {
+    margin-bottom: 30px;
+  }
+</style>
+
+<style>
+  .wrap {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  .back {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 56px;
+  }
+
+  .back a {
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.2s ease;
+  }
+
+  .back a:hover {
+    color: var(--accent);
+  }
+
+  .head {
+    margin-bottom: 36px;
+  }
+
+  .head h1 {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+
+  .body {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--text);
+  }
+
+  .body p {
+    margin-bottom: 24px;
+  }
+
+  .closing {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--accent);
+  }
+
+  .signature {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 0;
+  }
+
+  .foot {
+    margin-top: 80px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+  }
+
+  .foot a {
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+  }
+
+  .foot a:hover {
+    color: var(--accent);
+  }
+
+  @media (max-width: 480px) {
+    .head h1 { font-size: 24px; }
+    .body { font-size: 16px; }
+    .wrap { padding: 48px 20px 64px; }
+  }
+</style>

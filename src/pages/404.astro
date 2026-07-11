@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="页面飘走了 — Wisptag">
+  <main class="wrap">
+    <div class="brand-row">
+      <a href="/" class="brand">
+        <span class="mark" aria-hidden="true">〜</span>
+        <span class="brand-name">WISPTAG</span>
+      </a>
+    </div>
+
+    <div class="content">
+      <p class="code">404</p>
+      <h1>这缕念头，飘走了。</h1>
+      <p class="sub">你要找的页面不存在，或者已经被移走了。</p>
+
+      <a href="/" class="back-link">
+        <svg width="12" height="12" viewBox="0 0 14 14" fill="none" style="vertical-align: -1px; margin-right: 6px;">
+          <path d="M12 7H2M2 7L6 3M2 7L6 11" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        回到首页
+      </a>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 96px 24px 64px;
+    min-height: 60vh;
+  }
+
+  .brand-row {
+    margin-bottom: 96px;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .mark {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    color: var(--accent);
+  }
+
+  .brand-name {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+
+  .content {
+    text-align: center;
+    padding: 40px 0;
+  }
+
+  .code {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+
+  .content h1 {
+    font-family: var(--font-serif);
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+
+  .sub {
+    margin-top: 16px;
+    font-size: 15px;
+    color: var(--text-muted);
+  }
+
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 48px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+  }
+
+  .back-link:hover {
+    color: var(--accent);
+  }
+
+  @media (max-width: 480px) {
+    .content h1 { font-size: 26px; }
+    .wrap { padding: 64px 20px 48px; }
+  }
+</style>

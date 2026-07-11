@@ -1,0 +1,43 @@
+:root {
+	--bg: #f6f5f0;
+	--text: #1a1a18;
+	--text-muted: #8a8880;
+	--accent: #3d4a4a;
+	--border: #e2e0d8;
+	--font-serif: 'LXGW WenKai', 'Source Serif Pro', Georgia, serif;
+	/* --font-serif: 'Source Serif Pro', 'Noto Serif SC', Georgia, serif; */
+	--font-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+	--font-sans: -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
+  }
+  
+  * {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+  }
+  
+  body {
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--font-sans);
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+  }
+  
+  ::selection {
+	background: var(--accent);
+	color: var(--bg);
+  }
+  
+  a {
+	color: inherit;
+	text-decoration: none;
+  }
+
+  @font-face {
+	font-family: 'LXGW WenKai';
+	src: url('/fonts/LXGWWenKai-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-display: swap;
+	unicode-range: U+4E00-9FFF; /* 常用汉字范围，按需再细分 */
+  }
